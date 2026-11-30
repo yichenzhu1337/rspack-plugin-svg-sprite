@@ -105,7 +105,7 @@ import BaseIcon from './components/BaseIcon';
 | `compilation.hooks.additionalAssets`                   | Emits the sprite file                  |
 | `compilation.hooks.afterOptimizeChunks`                | Replaces placeholders in module source |
 
-These hooks don't exist in Rspack, which is why [`rspack-plugin-svg-sprite`](https://github.com/yichenzhu1337/rspack-plugin-svg-sprite) was created as a compatible replacement. The migration is straightforward — see the [migration guide](../../README.md#-migrating-from-svg-sprite-loader).
+These hooks don't exist in Rspack, which is why [`rspack-plugin-svg-sprite`](https://github.com/yichenzhu1337/rspack-plugin-svg-sprite) was created as a compatible replacement. The migration is straightforward — see the [migration guide](../../README.md#migrating-from-svg-sprite-loader).
 
 ## 📂 Project structure
 
@@ -131,4 +131,4 @@ react-webpack/
 
 - [rspack-plugin-svg-sprite](https://github.com/yichenzhu1337/rspack-plugin-svg-sprite) — the Rspack-compatible replacement
 - [react-rspack example](../react-rspack/) — same UI built with Rspack + `rspack-plugin-svg-sprite`
-- [Migration guide](../../README.md#-migrating-from-svg-sprite-loader) — step-by-step instructions to switch from `svg-sprite-loader`
+- [Migration guide](../../README.md#migrating-from-svg-sprite-loader) — step-by-step instructions to switch from `svg-sprite-loader`
