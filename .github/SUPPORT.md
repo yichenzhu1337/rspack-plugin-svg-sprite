@@ -12,7 +12,7 @@
 
 ### 🔍 Before you ask
 
-Check the Troubleshooting section of the [README](../README.md) and search existing issues and discussions.
+Check the [Troubleshooting](https://yichenzhu1337.github.io/rspack-plugin-svg-sprite/docs/faq) page and search existing issues and discussions.
 
 ### 💡 What helps
 

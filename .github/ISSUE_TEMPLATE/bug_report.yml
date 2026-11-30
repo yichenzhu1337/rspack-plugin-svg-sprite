@@ -97,5 +97,5 @@ body:
     attributes:
       label: Before submitting
       options:
-        - label: I searched existing issues and read the Troubleshooting section of the README.
+        - label: I searched existing issues and read the [Troubleshooting](https://yichenzhu1337.github.io/rspack-plugin-svg-sprite/docs/faq) page.
           required: true
